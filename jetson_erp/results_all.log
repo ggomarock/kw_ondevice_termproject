@@ -1,0 +1,43 @@
+t01: hfov 72.08, 65 overlapping pairs
+t02: hfov 73.79, 69 overlapping pairs
+t03: hfov 73.28, 68 overlapping pairs
+t04: hfov 72.65, 63 overlapping pairs
+t05: hfov 76.65, 80 overlapping pairs
+t06: hfov 75.00, 70 overlapping pairs
+t07: hfov 76.08, 68 overlapping pairs
+t08: hfov 76.07, 70 overlapping pairs
+t09: hfov 73.63, 70 overlapping pairs
+t10: hfov 74.68, 68 overlapping pairs
+
+=== sift
+  t01: ok  23/65  largest 13/24     2.2s       0MB  outside: 9U 10U 11U 5H 6H 8U 12U 13U 14U 19D 22Z
+  t02: ok  15/69  largest 13/24     2.2s       0MB  outside: 6H 8U 9U 11U 12U 13U 14U 16D 20D 22Z 23N
+  t03: ok  25/68  largest 16/24     2.6s       0MB  outside: 8U 9U 10U 13U 14U 15D 16D 22Z
+  t04: ok  15/63  largest  6/24     2.3s       0MB  outside: 1H 2H 15D 16D 4H 12U 13U 9U 10U 3H 8U 11U 14U 17D 18D 21D 22Z 23N
+  t05: ok  14/80  largest 11/24     2.1s       0MB  outside: 5H 6H 12U 13U 14U 15D 16D 17D 19D 20D 21D 22Z 23N
+  t06: ok  48/70  largest 23/24     2.1s       0MB  outside: 5H
+  t07: ok  41/68  largest 21/24     3.9s       0MB  outside: 8U 9U 22Z
+  t08: ok  34/70  largest 21/24     2.6s       0MB  outside: 15D 22Z 23N
+  t09: ok  16/70  largest  9/24     2.3s       0MB  outside: 15D 16D 17D 20D 21D 3H 4H 5H 18D 19D 2H 12U 13U 22Z 23N
+  t10: ok  46/68  largest 22/24     3.1s       0MB  outside: 3H 22Z
+
+=== lightglue
+  t01: ok  35/65  largest 21/24     6.6s     478MB  outside: 5H 12U 22Z
+  t02: ok  44/69  largest 24/24     6.5s     496MB  
+  t03: ok  46/68  largest 24/24     6.3s     520MB  
+  t04: ok  39/63  largest 21/24     5.8s     538MB  outside: 9U 10U 22Z
+  t05: ok  47/80  largest 23/24     7.1s     558MB  outside: 17D
+  t06: ok  41/70  largest 23/24     6.3s     580MB  outside: 5H
+  t07: ok  47/68  largest 23/24     6.4s     605MB  outside: 22Z
+  t08: ok  42/70  largest 23/24     6.3s     628MB  outside: 22Z
+  t09: ok  38/70  largest 22/24     6.3s     642MB  outside: 13U 22Z
+  t10: ok  49/68  largest 23/24     6.6s     674MB  outside: 22Z
+
+=== roma
+C:\Users\pjb92\AppData\Local\Programs\Python\Python311\Lib\site-packages\romatch\models\model_zoo\roma_models.py:49: UserWarning: Local correlation is not supported on non-Linux platforms, setting use_custom_corr to False
+  warnings.warn("Local correlation is not supported on non-Linux platforms, setting use_custom_corr to False")
+[32m2026-11-13 14:01:49.199 +09:00[0m | [1mINFO    [0m | [36mromatch.models.model_zoo.roma_models[0m:[36mroma_model[0m:[36m61[0m - [1mUsing coarse resolution (560, 560), and upsample res (864, 864)[0m
+C:\Users\pjb92\AppData\Local\Programs\Python\Python311\Lib\site-packages\romatch\models\model_zoo\roma_models.py:67: UserWarning: Local correlation is not supported on non-Linux platforms, setting use_custom_corr to False
+  warnings.warn("Local correlation is not supported on non-Linux platforms, setting use_custom_corr to False")
+C:\Users\pjb92\AppData\Local\Programs\Python\Python311\Lib\site-packages\romatch\models\matcher.py:51: UserWarning: Local correlation is not supported on non-Linux platforms, setting use_custom_corr to False
+  warn("Local correlation is not supported on non-Linux platforms, setting use_custom_corr to False")
